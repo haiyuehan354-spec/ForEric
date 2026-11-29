@@ -188,7 +188,7 @@ const QUESTIONS = [
     "options": [
       "Five guys",
       "Pasta Corner",
-      "吃鸡",
+      "Milano sandwiches",
       "Shake Shack"
     ],
     "correct": "Pasta Corner",
@@ -413,13 +413,13 @@ const stub=home.querySelector(".ticket-stub");stub.onclick=()=>{stub.disabled=tr
 case 7:musicRoom();break;
 
 case 1: case 2: case 3: case 4: question(QUESTIONS[state.step-1]);break;
-case 5:add("small","05 · MEMORY GALLERY · 时光收藏馆");add("h2","那些值得收藏的日子");let grid=add("div",undefined,"photos");GALLERY.forEach(p=>{let b=button("",()=>{if(img.complete&&img.naturalWidth){$("large").src=p.src;$("large").alt=p.caption;$("viewer").showModal()}else message("这张照片还等待你放入 assets 文件夹。")},"photo");let img=el("img");img.alt=p.caption;let ph=el("div","待收藏的照片","placeholder");ph.hidden=true;img.onerror=()=>{img.hidden=true;ph.hidden=false};img.src=p.src;b.append(img,ph,el("div",p.caption));grid.append(b)});nav(()=>move(8),"夜幕降临，去看烟花 →");break;
+case 5:add("small","05 · MEMORY GALLERY · 时光收藏馆");add("h2","^ω^");let grid=add("div",undefined,"photos");GALLERY.forEach(p=>{let b=button("",()=>{if(img.complete&&img.naturalWidth){$("large").src=p.src;$("large").alt=p.caption;$("viewer").showModal()}else message("这张照片还等待你放入 assets 文件夹。")},"photo");let img=el("img");img.alt=p.caption;let ph=el("div","待收藏的照片","placeholder");ph.hidden=true;img.onerror=()=>{img.hidden=true;ph.hidden=false};img.src=p.src;b.append(img,ph,el("div",p.caption));grid.append(b)});nav(()=>move(8),"夜幕降临，去看烟花 →");break;
 case 8:fireRoom();break;
 case 9:carouselRoom();break;
 case 10:giftRoom();break;
 case 6:{
  const ending=add("div",undefined,"ending");
- ending.append(el("small","08 · UNTIL NEXT TIME · 闭园时分"),el("h1","一周年快乐"),el("div",undefined,"ending-rule"),el("p","今日的旅程到此结束，\n属于我们的故事，永不打烊。","ending-copy"),el("div","2025.12.03 — Forever","ending-date"),el("div","♡","ending-heart"));
+ ending.append(el("small","08 · UNTIL NEXT TIME · 闭园时分"),el("h1","一周年快乐"),el("div",undefined,"ending-rule"),el("p","今日的旅程到此结束，\n。","ending-copy"),el("div","2025.12.03 — Forever","ending-date"),el("div","♡","ending-heart"));
  const n=el("div",undefined,"nav");n.append(button("← 返回扭蛋机",()=>move(10)),button("再次入园",()=>move(0)));ending.append(n);
  break;
 }
